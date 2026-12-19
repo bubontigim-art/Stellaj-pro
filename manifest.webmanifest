@@ -1,0 +1,12 @@
+
+{
+  "name": "STELLAJ PRO",
+  "short_name": "STELLAJ PRO",
+  "description": "Ishlab chiqarish boshqaruv tizimi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f5f3",
+  "theme_color": "#123b2b"
+}
